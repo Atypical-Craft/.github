@@ -18,7 +18,7 @@ français, une vidéo longue toutes les deux semaines.
 
 | La vidéo | Le code |
 |---|---|
-| [Créer un serveur MCP en C# avec Claude Code (pas à pas)](https://www.youtube.com/@AtypicalCraft) | [MiniAdr](https://github.com/Atypical-Craft/MiniAdr) |
+| [Créer un serveur MCP en C# avec Claude Code (pas à pas)](https://youtu.be/RV9sKrqleOo) | [MiniAdr](https://github.com/Atypical-Craft/MiniAdr) |
 | [J'ai demandé à une IA de saboter le code d'une autre](https://youtu.be/o3Rj5tzZuRs) | [duel-ia-tests](https://github.com/phmatray/duel-ia-tests) |
 | [J'ai entraîné une IA à rendre les jeux Game Boy plus beaux](https://youtu.be/EhFrzpf0244) | [cartouche](https://github.com/phmatray/cartouche) |
 | [J'ai construit un musée 3D pour mes projets GitHub](https://youtu.be/pLT7bAfsApg) | [museum](https://github.com/phmatray/museum) |
